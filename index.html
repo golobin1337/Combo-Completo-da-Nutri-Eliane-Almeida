@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Receitas da Nutri Eliane Almeida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Caveat:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+
+    <!-- ===== HERO ===== -->
+    <header class="hero">
+      <div class="avatar">
+        <!-- TROCAR: foto da chef -->
+        <img src="assets/nutri.webp" alt="Nutri Eliane Almeida" />
+        <span class="verified" aria-label="Perfil verificado">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </div>
+
+      <p class="eyebrow"><span>Receitas práticas para o dia a dia</span></p>
+      <h1 class="hero-title">
+        Receitas da Nutri
+        <em>Eliane Almeida</em>
+      </h1>
+      <p class="hero-sub">Do café da manhã à sobremesa, encontre receitas fáceis, gostosas e econômicas. Escolha seu livro digital e tenha sempre uma ideia nova do que preparar.</p>
+
+      <ul class="chips">
+        <li>+1.900 receitas</li>
+        <li>12 livros digitais</li>
+        <li>Leia no celular</li>
+      </ul>
+
+      <a class="btn-app" href="#catalog">
+        Explorar livros de receitas
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M12 19l-6-6M12 19l6-6" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </header>
+
+    <!-- ===== CATÁLOGO ===== -->
+    <main class="catalog" id="catalog">
+      <h2 class="section-title">Biblioteca <em>Oficial</em></h2>
+
+      <nav class="tabs" id="tabs">
+        <button class="tab is-active" data-filter="todos">Todos</button>
+        <button class="tab" data-filter="refeicoes">Refeições</button>
+        <button class="tab" data-filter="cafes-lanches">Cafés e lanches</button>
+        <button class="tab" data-filter="sobremesas">Sobremesas</button>
+        <button class="tab" data-filter="petiscos">Petiscos</button>
+      </nav>
+
+      <p class="results" id="results">12 livros digitais disponíveis</p>
+
+      <div class="grid" id="grid"><!-- preenchido via JS --></div>
+
+      <p class="empty" id="empty" hidden>Nenhum livro encontrado. Tente outra busca. 🍳</p>
+
+      <!-- ===== COMBO ===== -->
+      <section class="combo">
+        <div class="combo-mosaic">
+          <img src="assets/COMBO.webp" alt="Combo com os 12 livros digitais da Nutri Eliane Almeida" />
+        </div>
+
+        <div class="combo-body">
+          <span class="combo-tag">Oferta especial</span>
+          <h3 class="combo-title">Combo Completo da Nutri Eliane Almeida</h3>
+          <p class="combo-lead">Leve os 12 livros digitais por apenas <strong>R$ 97,00</strong></p>
+          <p class="combo-text">Tenha mais de 1.900 receitas à mão para variar o cardápio da semana. O combo reúne todos os livros da biblioteca, dos cafés da manhã e marmitas aos picolés, sobremesas e petiscos de boteco.</p>
+
+          <ul class="combo-list">
+            <li>12 livros digitais completos</li>
+            <li>Acesso imediato após a compra</li>
+            <li>Leia no celular</li>
+          </ul>
+
+          <div class="combo-price">
+            <p class="combo-compare">Comprando separadamente<br><s>R$ 238,80</s> · 12 livros a R$ 19,90 cada</p>
+            <p class="combo-now">No combo, você paga só</p>
+            <p class="combo-value">R$ 97,00</p>
+            <p class="combo-save">Economize R$ 141,80</p>
+          </div>
+
+          <a class="combo-btn" href="https://pay.wiapy.com/hg2ltAecRag">
+            SIM, QUERO LEVAR TUDO!
+            <svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H9M17 7v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Receitas da Nutri Eliane Almeida · Todos os direitos reservados</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
