@@ -76,8 +76,10 @@ em { font-style: normal; }
   text-transform: uppercase;
   margin-bottom: 8px;
 }
+.eyebrow span { white-space: nowrap; }
 .eyebrow::before, .eyebrow::after {
   content: "";
+  flex-shrink: 0;
   width: 26px;
   height: 1.5px;
   background: var(--orange);
@@ -113,17 +115,18 @@ em { font-style: normal; }
 .chips {
   list-style: none;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   justify-content: center;
-  gap: 10px;
+  gap: 7px;
   margin: 22px 0 24px;
 }
 .chips li {
   background: #fff;
   color: var(--navy);
   font-weight: 600;
-  font-size: 13.5px;
-  padding: 9px 16px;
+  font-size: 12px;
+  white-space: nowrap;
+  padding: 8px 12px;
   border-radius: 999px;
   box-shadow: var(--shadow-sm);
 }
@@ -455,8 +458,19 @@ em { font-style: normal; }
   box-shadow: 0 12px 26px rgba(214, 21, 111, 0.35);
   transition: transform .15s, box-shadow .15s;
 }
-.combo-btn:hover { transform: translateY(-2px); box-shadow: 0 16px 32px rgba(214, 21, 111, 0.45); }
+.combo-btn:hover { box-shadow: 0 16px 32px rgba(214, 21, 111, 0.45); }
 .combo-btn svg { width: 18px; height: 18px; }
+
+@keyframes combo-pulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 12px 26px rgba(214, 21, 111, 0.35); }
+  50% { transform: scale(1.035); box-shadow: 0 16px 34px rgba(214, 21, 111, 0.5); }
+}
+.combo-btn { animation: combo-pulse 2s ease-in-out infinite; }
+.combo-btn:hover { animation-play-state: paused; transform: translateY(-2px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .combo-btn { animation: none; }
+}
 
 @media (min-width: 560px) {
   .combo-title { font-size: 28px; }
